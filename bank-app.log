@@ -1,0 +1,155 @@
+2026-01-14 15:40:59.586 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱5000.0
+2026-01-14 15:40:59.591 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱5000.0, New balance: ₱15000.0
+2026-01-14 15:40:59.591 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱3000.0
+2026-01-14 15:40:59.592 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal completed: ₱3000.0, New balance: ₱12000.0
+2026-01-14 15:40:59.592 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱-500.0
+2026-01-14 15:40:59.593 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Invalid deposit amount: ₱-500.0
+2026-01-14 15:40:59.593 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Deposit failed: Deposit amount must be positive
+2026-01-14 15:40:59.593 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InvalidAmountException: Deposit amount must be positive
+	at ph.com.bpi.M4Activity8.BankAccount.deposit(BankAccount.java:15)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:54)
+2026-01-14 15:40:59.597 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱20000.0
+2026-01-14 15:40:59.597 [WARN] ph.com.bpi.M4Activity8.BankAccount - Insufficient funds: ₱12000.0 available
+2026-01-14 15:40:59.598 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Withdrawal failed: Insufficient funds for withdrawal
+2026-01-14 15:40:59.598 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InsufficientFundsException: Insufficient funds for withdrawal
+	at ph.com.bpi.M4Activity8.BankAccount.withdraw(BankAccount.java:36)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:61)
+2026-01-14 15:40:59.598 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱60000.0
+2026-01-14 15:40:59.598 [INFO] ph.com.bpi.M4Activity8.BankAccount - Large deposit: ₱60000.0 - requires verification
+2026-01-14 15:40:59.598 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱60000.0, New balance: ₱72000.0
+2026-01-14 15:43:11.331 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱5000.0
+2026-01-14 15:43:11.335 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱5000.0, New balance: ₱15000.0
+2026-01-14 15:43:11.335 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱3000.0
+2026-01-14 15:43:11.336 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal completed: ₱3000.0, New balance: ₱12000.0
+2026-01-14 15:43:11.336 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱-500.0
+2026-01-14 15:43:11.336 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Invalid deposit amount: ₱-500.0
+2026-01-14 15:43:11.337 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Deposit failed: Deposit amount must be positive
+2026-01-14 15:43:11.337 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InvalidAmountException: Deposit amount must be positive
+	at ph.com.bpi.M4Activity8.BankAccount.deposit(BankAccount.java:15)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:54)
+2026-01-14 15:43:11.340 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱20000.0
+2026-01-14 15:43:11.340 [WARN] ph.com.bpi.M4Activity8.BankAccount - Insufficient funds: ₱12000.0 available
+2026-01-14 15:43:11.340 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Withdrawal failed: Insufficient funds for withdrawal
+2026-01-14 15:43:11.340 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InsufficientFundsException: Insufficient funds for withdrawal
+	at ph.com.bpi.M4Activity8.BankAccount.withdraw(BankAccount.java:36)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:61)
+2026-01-14 15:43:11.340 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱60000.0
+2026-01-14 15:43:11.340 [INFO] ph.com.bpi.M4Activity8.BankAccount - Large deposit: ₱60000.0 - requires verification
+2026-01-14 15:43:11.340 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱60000.0, New balance: ₱72000.0
+2026-01-14 15:44:17.561 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱5000.0
+2026-01-14 15:44:17.563 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱5000.0, New balance: ₱15000.0
+2026-01-14 15:44:17.564 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱3000.0
+2026-01-14 15:44:17.564 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal completed: ₱3000.0, New balance: ₱12000.0
+2026-01-14 15:44:17.564 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱-500.0
+2026-01-14 15:44:17.566 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Invalid deposit amount: ₱-500.0
+2026-01-14 15:44:17.566 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Deposit failed: Deposit amount must be positive
+2026-01-14 15:44:17.566 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InvalidAmountException: Deposit amount must be positive
+	at ph.com.bpi.M4Activity8.BankAccount.deposit(BankAccount.java:15)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:54)
+2026-01-14 15:44:17.568 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱20000.0
+2026-01-14 15:44:17.568 [WARN] ph.com.bpi.M4Activity8.BankAccount - Insufficient funds: ₱12000.0 available
+2026-01-14 15:44:17.569 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Withdrawal failed: Insufficient funds for withdrawal
+2026-01-14 15:44:17.569 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InsufficientFundsException: Insufficient funds for withdrawal
+	at ph.com.bpi.M4Activity8.BankAccount.withdraw(BankAccount.java:36)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:61)
+2026-01-14 15:44:17.569 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱60000.0
+2026-01-14 15:44:17.569 [INFO] ph.com.bpi.M4Activity8.BankAccount - Large deposit: ₱60000.0 - requires verification
+2026-01-14 15:44:17.570 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱60000.0, New balance: ₱72000.0
+2026-01-14 16:26:24.621 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱5000.0
+2026-01-14 16:26:24.624 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱5000.0, New balance: ₱15000.0
+2026-01-14 16:26:24.625 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱3000.0
+2026-01-14 16:26:24.625 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal completed: ₱3000.0, New balance: ₱12000.0
+2026-01-14 16:26:24.625 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱-500.0
+2026-01-14 16:26:24.625 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Invalid deposit amount: ₱-500.0
+2026-01-14 16:26:24.625 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Deposit failed: Deposit amount must be positive
+2026-01-14 16:26:24.625 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InvalidAmountException: Deposit amount must be positive
+	at ph.com.bpi.M4Activity8.BankAccount.deposit(BankAccount.java:15)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:54)
+2026-01-14 16:26:24.628 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱20000.0
+2026-01-14 16:26:24.629 [WARN] ph.com.bpi.M4Activity8.BankAccount - Insufficient funds: ₱12000.0 available
+2026-01-14 16:26:24.629 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Withdrawal failed: Insufficient funds for withdrawal
+2026-01-14 16:26:24.629 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InsufficientFundsException: Insufficient funds for withdrawal
+	at ph.com.bpi.M4Activity8.BankAccount.withdraw(BankAccount.java:36)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:61)
+2026-01-14 16:26:24.629 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱60000.0
+2026-01-14 16:26:24.629 [INFO] ph.com.bpi.M4Activity8.BankAccount - Large deposit: ₱60000.0 - requires verification
+2026-01-14 16:26:24.629 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱60000.0, New balance: ₱72000.0
+2026-01-14 16:30:52.717 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱5000.0
+2026-01-14 16:30:52.722 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱5000.0, New balance: ₱15000.0
+2026-01-14 16:30:52.723 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱3000.0
+2026-01-14 16:30:52.723 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal completed: ₱3000.0, New balance: ₱12000.0
+2026-01-14 16:30:52.723 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱-500.0
+2026-01-14 16:30:52.723 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Invalid deposit amount: ₱-500.0
+2026-01-14 16:30:52.723 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Deposit failed: Deposit amount must be positive
+2026-01-14 16:30:52.723 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InvalidAmountException: Deposit amount must be positive
+	at ph.com.bpi.M4Activity8.BankAccount.deposit(BankAccount.java:15)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:54)
+2026-01-14 16:30:52.726 [INFO] ph.com.bpi.M4Activity8.BankAccount - Withdrawal requested: ₱20000.0
+2026-01-14 16:30:52.726 [WARN] ph.com.bpi.M4Activity8.BankAccount - Insufficient funds: ₱12000.0 available
+2026-01-14 16:30:52.726 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Withdrawal failed: Insufficient funds for withdrawal
+2026-01-14 16:30:52.726 [ERROR] ph.com.bpi.M4Activity8.BankAccount - Exception stack:
+ph.com.bpi.M4Activity8.InsufficientFundsException: Insufficient funds for withdrawal
+	at ph.com.bpi.M4Activity8.BankAccount.withdraw(BankAccount.java:36)
+	at ph.com.bpi.M4Activity8.BankAccount.main(BankAccount.java:61)
+2026-01-14 16:30:52.726 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit requested: ₱60000.0
+2026-01-14 16:30:52.726 [INFO] ph.com.bpi.M4Activity8.BankAccount - Large deposit: ₱60000.0 - requires verification
+2026-01-14 16:30:52.727 [INFO] ph.com.bpi.M4Activity8.BankAccount - Deposit completed: ₱60000.0, New balance: ₱72000.0
+2026-01-14 16:35:18.364 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: John Doe
+2026-01-14 16:40:34.704 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: John Doe
+2026-01-14 16:43:23.015 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: John Doe
+2026-01-14 16:43:23.019 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Account ACC001 created successfully for John Doe
+2026-01-14 16:43:23.019 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Jane Smith
+2026-01-14 16:43:23.019 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Account ACC002 created successfully for Jane Smith
+2026-01-14 16:43:23.021 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC002, amount: 3000.0
+2026-01-14 16:43:23.022 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer successful: ACC001 -> ACC002, amount: 3000.0
+2026-01-14 16:43:23.023 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC999, amount: 1000.0
+2026-01-14 16:43:23.024 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: destination account ACC999 not found
+2026-01-14 16:43:23.025 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC002, amount: -500.0
+2026-01-14 16:43:23.025 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: invalid amount -500.0
+2026-01-14 16:43:23.043 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC001, amount: 1000.0
+2026-01-14 16:43:23.043 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: same source and destination account ACC001
+2026-01-14 16:43:23.043 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC999 -> ACC002, amount: 1000.0
+2026-01-14 16:43:23.043 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: source account ACC999 not found
+2026-01-14 16:43:23.045 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC002 -> ACC001, amount: 50000.0
+2026-01-14 16:43:23.045 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: insufficient funds in account ACC002. Balance: 8000.0, Required: 50000.0
+2026-01-14 16:43:23.046 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Bob Johnson
+2026-01-14 16:43:23.046 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: account ACC001 already exists
+2026-01-14 16:43:23.046 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Alice Brown
+2026-01-14 16:43:23.046 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: account number is null or empty
+2026-01-14 16:43:23.047 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: 
+2026-01-14 16:43:23.047 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: owner name is null or empty
+2026-01-14 16:43:23.047 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Charlie Wilson
+2026-01-14 16:43:23.047 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: invalid initial balance -1000.0
+2026-01-14 16:44:59.941 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: John Doe
+2026-01-14 16:44:59.943 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Account ACC001 created successfully for John Doe
+2026-01-14 16:44:59.943 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Jane Smith
+2026-01-14 16:44:59.943 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Account ACC002 created successfully for Jane Smith
+2026-01-14 16:44:59.945 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC002, amount: 3000.0
+2026-01-14 16:44:59.946 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer successful: ACC001 -> ACC002, amount: 3000.0
+2026-01-14 16:44:59.946 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC999, amount: 1000.0
+2026-01-14 16:44:59.946 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: destination account ACC999 not found
+2026-01-14 16:44:59.947 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC002, amount: -500.0
+2026-01-14 16:44:59.947 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: invalid amount -500.0
+2026-01-14 16:44:59.949 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC001 -> ACC001, amount: 1000.0
+2026-01-14 16:44:59.949 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: same source and destination account ACC001
+2026-01-14 16:44:59.949 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC999 -> ACC002, amount: 1000.0
+2026-01-14 16:44:59.949 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: source account ACC999 not found
+2026-01-14 16:44:59.950 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Transfer request: ACC002 -> ACC001, amount: 50000.0
+2026-01-14 16:44:59.950 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Transfer failed: insufficient funds in account ACC002. Balance: 8000.0, Required: 50000.0
+2026-01-14 16:44:59.951 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Bob Johnson
+2026-01-14 16:44:59.951 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: account ACC001 already exists
+2026-01-14 16:44:59.952 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Alice Brown
+2026-01-14 16:44:59.952 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: account number is null or empty
+2026-01-14 16:44:59.952 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: 
+2026-01-14 16:44:59.953 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: owner name is null or empty
+2026-01-14 16:44:59.953 [INFO] ph.com.bpi.M4Activity9.BankAccountService - Creating account for owner: Charlie Wilson
+2026-01-14 16:44:59.954 [WARN] ph.com.bpi.M4Activity9.BankAccountService - Account creation failed: invalid initial balance -1000.0
